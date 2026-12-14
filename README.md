@@ -20,6 +20,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0234-palindrome-linked-list) |
 | [1472-design-browser-history](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/1472-design-browser-history) |
 ## Recursion
@@ -59,6 +60,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Math
@@ -93,6 +95,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -106,6 +109,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0701-insert-into-a-binary-search-tree) |
