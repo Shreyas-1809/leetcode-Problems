@@ -40,8 +40,10 @@ class Solution {
         int mid = 0;
         for(int i = start;i<=end;i++)
         {
-            if(value == inorder[i])
+            if(value == inorder[i]){
             mid = i;
+            break;
+        }
         }
 
         TreeNode root = new TreeNode(inorder[mid]);
