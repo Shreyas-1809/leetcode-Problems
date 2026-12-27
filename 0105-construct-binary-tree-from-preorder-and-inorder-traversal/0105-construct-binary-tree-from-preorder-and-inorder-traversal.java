@@ -15,30 +15,41 @@
  */
 
 class Solution {
-    int preIndex = 0;
 
+            int preindex = 0;
     public TreeNode buildTree(int[] preorder, int[] inorder) {
-        return build(preorder, inorder, 0, inorder.length - 1);
+
+        if(preorder.length != inorder.length)
+        return null;
+
+        TreeNode result = build(preorder , inorder , 0 , inorder.length-1);
+
+        return result;
+        
+
     }
 
-    public TreeNode build(int[] preorder, int[] inorder, int start, int end) {
-        if (start > end)
-            return null;
+    public TreeNode build(int[] preorder , int[] inorder , int start , int end)
+    {
+        if(start>end)
+        return null;
+        
+        
+        int value = preorder[preindex];
 
-        TreeNode root = new TreeNode(preorder[preIndex]);
-        preIndex++;
-
-        int mid = start;
-
-        for (int i = start; i <= end; i++) {
-            if (inorder[i] == root.val) {
-                mid = i;
-                break;
-            }
+        int mid = 0;
+        for(int i = start;i<=end;i++)
+        {
+            if(value == inorder[i])
+            mid = i;
         }
 
-        root.left = build(preorder, inorder, start, mid - 1);
-        root.right = build(preorder, inorder, mid + 1, end);
+        TreeNode root = new TreeNode(inorder[mid]);
+        preindex++;
+
+        root.left = build(preorder , inorder , start ,mid-1);
+        root.right = build(preorder , inorder , mid+1 , end);
+        
 
         return root;
     }
