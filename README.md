@@ -36,6 +36,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0142-linked-list-cycle-ii) |
+| [0242-valid-anagram](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0242-valid-anagram) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -96,6 +97,7 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
+| [0242-valid-anagram](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0242-valid-anagram) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -163,4 +165,8 @@
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0543-diameter-of-binary-tree) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Shreyas-1809/leetcode-Problems/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
